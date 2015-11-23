@@ -1,4 +1,3 @@
-# SSA
 Lighweigth framework for Small Subnetwork Analysis (SSA)
 
 ## How to run SSA.ME
